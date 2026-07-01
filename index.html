@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AJ Funk — 32bitcolor</title>
+  <meta name="description" content="AJ Funk (32bitcolor) — builder of frag95 and other things. Projects, code, and contact." />
+
+  <!-- Open Graph / social preview -->
+  <meta property="og:title" content="AJ Funk — 32bitcolor" />
+  <meta property="og:description" content="Builder of frag95 and other things. Projects, code, and contact." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://32bitcolor.github.io" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <nav class="nav">
+      <a href="#top" class="brand">32<span class="brand-accent">bit</span>color</a>
+      <ul class="nav-links">
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <p class="eyebrow">// AJ Funk</p>
+      <h1 class="hero-title">
+        I build <span class="grad">retro-flavored</span><br />
+        software &amp; systems.
+      </h1>
+      <p class="hero-sub">
+        Forever tired. Currently putting a 90s aesthetic on modern Linux with
+        <a href="https://github.com/32bitcolor/frag95">frag95</a>.
+      </p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#projects">View projects</a>
+        <a class="btn btn-ghost" href="https://github.com/32bitcolor">GitHub &#8599;</a>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <h2 class="section-title"><span class="hash">#</span> projects</h2>
+      <div class="cards">
+
+        <article class="card">
+          <div class="card-head">
+            <h3>frag95</h3>
+            <span class="tag">Shell</span>
+          </div>
+          <p class="card-body">
+            A 90s-aesthetic, gaming-first Linux distro based on Arch. NVIDIA + AMD
+            out of the box, Steam, retro PC gaming, AUR-ready, KDE Plasma.
+          </p>
+          <div class="card-foot">
+            <a href="https://github.com/32bitcolor/frag95">Source &#8599;</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-head">
+            <h3>idstudio</h3>
+            <span class="tag">TypeScript</span>
+          </div>
+          <p class="card-body">
+            <!-- TODO: add a one-line description of idstudio -->
+            A TypeScript project. (Add a short description here.)
+          </p>
+          <div class="card-foot">
+            <a href="https://github.com/32bitcolor/idstudio">Source &#8599;</a>
+          </div>
+        </article>
+
+        <!-- Duplicate this block to add another project -->
+        <article class="card card-add">
+          <div class="card-head">
+            <h3>+ next</h3>
+          </div>
+          <p class="card-body">
+            More on the way. Copy a card in <code>index.html</code> to add one.
+          </p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <h2 class="section-title"><span class="hash">#</span> about</h2>
+      <div class="about">
+        <p>
+          I'm AJ &mdash; I like operating systems, retro computing, and making
+          software that feels good to use. Most of my time goes into
+          <a href="https://github.com/32bitcolor/frag95">frag95</a>, a Linux
+          distro that trades the sterile modern look for the fun of a 90s desktop
+          without giving up modern hardware support.
+        </p>
+        <p>
+          This site is a work in progress &mdash; consider it a changelog of the
+          stuff I make.
+        </p>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <h2 class="section-title"><span class="hash">#</span> contact</h2>
+      <div class="contact">
+        <a class="contact-link" href="mailto:austin.funk@mac.com">
+          <span class="contact-label">email</span>
+          <span class="contact-value">austin.funk@mac.com</span>
+        </a>
+        <a class="contact-link" href="https://github.com/32bitcolor">
+          <span class="contact-label">github</span>
+          <span class="contact-value">@32bitcolor</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year">2026</span> AJ Funk &middot; built with plain HTML &amp; CSS</p>
+  </footer>
+
+  <script>
+    // Set the year automatically
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

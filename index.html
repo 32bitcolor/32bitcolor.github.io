@@ -43,6 +43,7 @@
 
     <!-- HERO -->
     <section class="hero">
+      <div class="hero-copy">
       <p class="boot" aria-hidden="true"><span class="prompt">C:\&gt;</span> whoami<span class="caret"></span></p>
       <h1 class="hero-title">
         AJ Funk builds <span class="grad">self&#8209;hosted tools</span>,
@@ -58,11 +59,17 @@
         <a class="btn btn-ghost" href="https://github.com/32bitcolor">GitHub &#8599;</a>
       </div>
 
-      <dl class="stats">
-        <div><dt>public projects</dt><dd>5</dd></div>
-        <div><dt>latest release</dt><dd>AWCC-Linux 0.2.2</dd></div>
-        <div><dt>runs on</dt><dd>Linux + Proxmox</dd></div>
-      </dl>
+      </div>
+
+      <aside class="window status" aria-label="What I'm up to">
+        <div class="titlebar" aria-hidden="true"><span>status.txt</span><b></b><b></b><b></b></div>
+        <dl class="status-list">
+          <div><dt>Building</dt><dd><a href="https://github.com/32bitcolor/tavoro">Tavoro</a>, a workbench for instructional-design teams</dd></div>
+          <div><dt>Latest release</dt><dd><a href="https://github.com/32bitcolor/awcc-linux/releases/latest">AWCC-Linux 0.2.2</a></dd></div>
+          <div><dt>Daily driver</dt><dd>Bazzite on an Alienware m18</dd></div>
+          <div><dt>Homelab</dt><dd>Proxmox, always something running</dd></div>
+        </dl>
+      </aside>
     </section>
 
     <!-- WORK -->
@@ -83,10 +90,9 @@
           <p class="kicker">Featured · TypeScript · Next.js</p>
           <h3>Tavoro</h3>
           <p>
-            A self-hosted workbench for instructional-design teams. It covers the
-            whole workflow in one place: intake requests, ADDIE/SAM projects,
-            storyboards and whiteboards, SME review links with guest reviewers,
-            sprints, and an objectives&nbsp;&rarr;&nbsp;content&nbsp;&rarr;&nbsp;assessment
+            A self-hosted workbench for instructional-design teams. Intake,
+            ADDIE/SAM projects, storyboards, SME review links and sprints live in
+            one place, tied together by an objectives &rarr; content &rarr; assessment
             alignment spine.
           </p>
           <ul class="chips">
@@ -103,13 +109,13 @@
         <article class="card">
           <div class="window window-sm">
             <div class="titlebar" aria-hidden="true"><span>awcc-linux</span><b></b><b></b><b></b></div>
-            <img src="img/awcc.webp" width="800" height="782" loading="lazy"
-                 alt="AWCC-Linux dashboard with CPU and GPU temperatures, fan speeds and a temperature history graph." />
+            <img src="img/awcc.webp" width="832" height="520" loading="lazy"
+                 alt="AWCC-Linux dashboard with thermal profile buttons, CPU and GPU temperature tiles and a temperature history graph." />
           </div>
           <div class="card-body">
             <div class="card-head">
               <h3>AWCC-Linux</h3>
-              <span class="tag">Python · GTK4</span>
+              <span class="tag">Python</span>
             </div>
             <p>
               Alienware Command Center for Linux. Live temps, thermal profiles,
@@ -127,14 +133,14 @@
           <div class="window window-sm window-95">
             <div class="titlebar" aria-hidden="true"><span>Frag95</span><b></b><b></b><b></b></div>
             <div class="desk95" role="img" aria-label="Illustration of a teal Windows 95-style desktop with a Start button and taskbar.">
-              <div class="desk-icons" aria-hidden="true"><i></i><i></i><i></i></div>
+              <div class="desk-icons" aria-hidden="true"><span><i></i>My PC</span><span><i></i>Games</span><span><i></i>Steam</span></div>
               <div class="taskbar" aria-hidden="true"><span class="start">Start</span><span class="clock">4:20 PM</span></div>
             </div>
           </div>
           <div class="card-body">
             <div class="card-head">
               <h3>Frag95</h3>
-              <span class="tag">Arch · Shell</span>
+              <span class="tag">Arch</span>
             </div>
             <p>
               A gaming-first Linux distro wearing a 90s desktop. NVIDIA and AMD
@@ -151,13 +157,13 @@
         <article class="card">
           <div class="window window-sm">
             <div class="titlebar" aria-hidden="true"><span>spice-panel</span><b></b><b></b><b></b></div>
-            <img src="img/spice.webp" width="1200" height="750" loading="lazy"
-                 alt="spice-panel dashboard in a blue-black sci-fi HUD style with server stats." />
+            <img src="img/spice.webp" width="1000" height="625" loading="lazy"
+                 alt="spice-panel's player overview: a player list beside server totals and a 14-day activity bar chart, in a blue-black sci-fi HUD style." />
           </div>
           <div class="card-body">
             <div class="card-head">
               <h3>spice-panel</h3>
-              <span class="tag">Go · React</span>
+              <span class="tag">Go</span>
             </div>
             <p>
               A web admin panel for Dune: Awakening private servers. It's a fork
@@ -185,7 +191,7 @@
           <a href="https://github.com/32bitcolor/openarcade">
             <span class="lab-name">OpenArcade</span>
             <span class="lab-desc">A self-hosted revival of GameSpy Arcade: server browser, rooms, buddies and voice for the classic games. Tauri + Rust.</span>
-            <span class="lab-status">planning</span>
+            <span class="lab-status">planning <span aria-hidden="true">&#8599;</span></span>
           </a>
         </li>
         <li>
@@ -224,11 +230,14 @@
             the way.
           </p>
         </div>
-        <ul class="stack" aria-label="Tools I use a lot">
+        <div class="about-side">
+        <p class="side-label">Tools I reach for</p>
+        <ul class="stack">
           <li>TypeScript</li><li>Next.js</li><li>React</li><li>Go</li>
           <li>Rust</li><li>Python</li><li>GTK4</li><li>Postgres</li>
           <li>Proxmox</li><li>Arch</li><li>Bazzite</li><li>MCP</li>
         </ul>
+        </div>
       </div>
     </section>
 
@@ -251,12 +260,24 @@
   </main>
 
   <footer class="site-footer">
+    <div class="footer-inner">
     <div class="spectrum" aria-hidden="true"></div>
     <p>&copy; <span id="year">2026</span> AJ Funk · plain HTML &amp; CSS · 16,777,216 colors and counting</p>
+    </div>
   </footer>
 
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Highlight the nav link for the section in view
+    const links = [...document.querySelectorAll('.nav-links a')];
+    const io = new IntersectionObserver(entries => {
+      for (const e of entries) {
+        if (!e.isIntersecting) continue;
+        links.forEach(a => a.toggleAttribute('aria-current', a.hash === '#' + e.target.id));
+      }
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    links.forEach(a => { const t = document.querySelector(a.hash); if (t) io.observe(t); });
   </script>
 </body>
 </html>

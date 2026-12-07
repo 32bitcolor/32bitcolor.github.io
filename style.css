@@ -245,6 +245,11 @@ main {
   font-family: var(--mono); font-size: 0.72rem; color: var(--text); line-height: 1.5;
   background: var(--bg-raise); border: 1px solid var(--border-hi); border-radius: 999px; padding: 0.2rem 0.65rem;
 }
+.feature-flip { grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); }
+.feature-flip .window { order: 2; }
+.feature-links { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; }
+.link-quiet { color: var(--text-dim); }
+.link-quiet:hover { color: var(--text); }
 .link { display: inline-block; padding: 0.4rem 0; font-family: var(--mono); font-size: 0.9rem; font-weight: 600; }
 
 /* ---------- Cards ---------- */
@@ -327,7 +332,8 @@ main {
 @media (max-width: 960px) {
   .hero { grid-template-columns: minmax(0, 1fr); }
   .status { max-width: 34rem; }
-  .feature { grid-template-columns: minmax(0, 1fr); }
+  .feature, .feature-flip { grid-template-columns: minmax(0, 1fr); }
+  .feature-flip .window { order: 0; }
   .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .cards .card:last-child:nth-child(odd) { grid-column: 1 / -1; flex-direction: row; align-items: center; gap: 1.25rem; }
   .cards .card:last-child:nth-child(odd) .window { flex: 0 0 50%; }

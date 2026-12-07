@@ -253,7 +253,8 @@ main {
 .link { display: inline-block; padding: 0.4rem 0; font-family: var(--mono); font-size: 0.9rem; font-weight: 600; }
 
 /* ---------- Cards ---------- */
-.cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
+.cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+.cards:has(> .card:nth-child(3)) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .card {
   background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius);
   padding: 0.85rem; display: flex; flex-direction: column;
@@ -334,7 +335,7 @@ main {
   .status { max-width: 34rem; }
   .feature, .feature-flip { grid-template-columns: minmax(0, 1fr); }
   .feature-flip .window { order: 0; }
-  .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cards, .cards:has(> .card:nth-child(3)) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .cards .card:last-child:nth-child(odd) { grid-column: 1 / -1; flex-direction: row; align-items: center; gap: 1.25rem; }
   .cards .card:last-child:nth-child(odd) .window { flex: 0 0 50%; }
   .cards .card:last-child:nth-child(odd) .card-body { padding-top: 0.2rem; }
@@ -345,7 +346,7 @@ main {
 @media (max-width: 640px) {
   body { font-size: 1rem; }
   .nav-links a { padding: 0.5rem 0.45rem; font-size: 0.8rem; }
-  .cards, .contact { grid-template-columns: minmax(0, 1fr); }
+  .cards, .cards:has(> .card:nth-child(3)), .contact { grid-template-columns: minmax(0, 1fr); }
   .cards .card:last-child:nth-child(odd) { flex-direction: column; align-items: stretch; gap: 0; }
   .cards .card:last-child:nth-child(odd) .card-body { padding-top: 1.1rem; }
   .section-head { flex-direction: column; align-items: flex-start; }

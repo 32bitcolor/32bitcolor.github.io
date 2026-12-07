@@ -14,7 +14,7 @@ Plain HTML + CSS, no build step. Edit and push; the live site updates in a minut
 ## Add a project
 - Shipped project: copy an `<article class="card">` block under **Selected work**,
   drop a screenshot in `img/` (`cwebp -q 80 shot.png -o img/name.webp`), and update
-  the title, tag, badge, description and link. Cards sit in a 3-column grid.
+  the title, tag, badge, description and link. The grid is 2 columns, or 3 once there are 3+ cards.
 - Early/experimental: add an `<li>` to the `.lab` list under **In the lab**.
 
 ## Preview locally

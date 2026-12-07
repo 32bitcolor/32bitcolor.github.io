@@ -277,20 +277,6 @@ main {
 .card-foot a { padding: 0.45rem 0; }
 .badge { font-size: 0.72rem; color: var(--cyan); background: rgba(53,224,214,0.1); border-radius: 6px; padding: 0.15rem 0.5rem; }
 
-/* ---------- Lab ---------- */
-.lab { list-style: none; margin: 0; padding: 0; border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; background: var(--bg-soft); }
-.lab li + li { border-top: 1px solid var(--border); }
-.lab a, .lab li > div {
-  display: grid; grid-template-columns: 12rem minmax(0, 1fr) 7rem; gap: 0.35rem 1.5rem; align-items: baseline;
-  padding: 1.15rem 1.4rem; color: inherit;
-}
-.lab a { transition: background 0.15s ease; }
-.lab a:hover { text-decoration: none; background: var(--bg-card); }
-.lab a:hover .lab-name { color: var(--cyan); }
-.lab-name { font-weight: 700; }
-.lab-desc { color: var(--text-dim); font-size: 0.95rem; }
-.lab-status { font-family: var(--mono); font-size: 0.72rem; color: var(--magenta); white-space: nowrap; text-align: right; }
-
 /* ---------- About ---------- */
 .about { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 3.5rem); align-items: start; }
 .about-text p { color: var(--text-dim); margin: 0 0 1rem; max-width: 60ch; }
@@ -340,8 +326,6 @@ main {
   .cards .card:last-child:nth-child(odd) .window { flex: 0 0 50%; }
   .cards .card:last-child:nth-child(odd) .card-body { padding-top: 0.2rem; }
   .about { grid-template-columns: minmax(0, 1fr); }
-  .lab a, .lab li > div { grid-template-columns: minmax(0, 1fr) auto; }
-  .lab-desc { grid-column: 1 / -1; grid-row: 2; }
 }
 @media (max-width: 640px) {
   body { font-size: 1rem; }
@@ -350,10 +334,8 @@ main {
   .cards .card:last-child:nth-child(odd) { flex-direction: column; align-items: stretch; gap: 0; }
   .cards .card:last-child:nth-child(odd) .card-body { padding-top: 1.1rem; }
   .section-head { flex-direction: column; align-items: flex-start; }
-  .lab a, .lab li > div { padding: 1rem 1.1rem; }
 }
 @media (max-width: 420px) {
-  .brand .pixels { display: none; }
   .nav { gap: 0.5rem; }
   .nav-links { gap: 0; }
   .nav-links a { padding: 0.5rem 0.35rem; font-size: 0.75rem; }

@@ -4,118 +4,239 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>AJ Funk — 32bitcolor</title>
-  <meta name="description" content="AJ Funk (32bitcolor) — builder of frag95 and other things. Projects, code, and contact." />
+  <meta name="description" content="AJ Funk (32bitcolor) builds self-hosted tools for learning teams, Linux utilities, and retro-flavored software. Tavoro, AWCC-Linux, Frag95 and more." />
+  <meta name="theme-color" content="#0b0d12" />
 
-  <!-- Open Graph / social preview -->
   <meta property="og:title" content="AJ Funk — 32bitcolor" />
-  <meta property="og:description" content="Builder of frag95 and other things. Projects, code, and contact." />
+  <meta property="og:description" content="Self-hosted tools for learning teams, Linux utilities, and retro-flavored software." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://32bitcolor.github.io" />
+  <meta property="og:image" content="https://32bitcolor.github.io/img/og.jpg" />
 
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='16' height='16' fill='%2335e0d6'/><rect x='16' width='16' height='16' fill='%23ff4fd8'/><rect y='16' width='16' height='16' fill='%23ffd23f'/><rect x='16' y='16' width='16' height='16' fill='%237c5cff'/></svg>" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <div class="scanlines" aria-hidden="true"></div>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="bg-grid" aria-hidden="true"></div>
 
   <header class="site-header">
-    <nav class="nav">
-      <a href="#top" class="brand">32<span class="brand-accent">bit</span>color</a>
+    <nav class="nav" aria-label="Main">
+      <a href="#top" class="brand" aria-label="32bitcolor home">
+        <span class="pixels" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span>32<span class="brand-accent">bit</span>color</span>
+      </a>
       <ul class="nav-links">
-        <li><a href="#projects">Projects</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#lab">Lab</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
   </header>
 
-  <main id="top">
+  <main id="main">
+    <span id="top"></span>
+
     <!-- HERO -->
     <section class="hero">
-      <p class="eyebrow">// AJ Funk</p>
+      <p class="boot" aria-hidden="true"><span class="prompt">C:\&gt;</span> whoami<span class="caret"></span></p>
       <h1 class="hero-title">
-        I build <span class="grad">retro-flavored</span><br />
-        software &amp; systems.
+        AJ Funk builds <span class="grad">self&#8209;hosted tools</span>,
+        Linux utilities &amp; retro&#8209;flavored software.
       </h1>
       <p class="hero-sub">
-        Forever tired. Currently putting a 90s aesthetic on modern Linux with
-        <a href="https://github.com/32bitcolor/frag95">frag95</a>.
+        By day I'm thinking about how learning teams work. The rest of the time
+        I'm in the homelab, tuning Linux for games, or bringing old software
+        back to life. Forever tired, forever building.
       </p>
       <div class="hero-cta">
-        <a class="btn btn-primary" href="#projects">View projects</a>
+        <a class="btn btn-primary" href="#work">See the work</a>
         <a class="btn btn-ghost" href="https://github.com/32bitcolor">GitHub &#8599;</a>
+      </div>
+
+      <dl class="stats">
+        <div><dt>public projects</dt><dd>5</dd></div>
+        <div><dt>latest release</dt><dd>AWCC-Linux 0.2.2</dd></div>
+        <div><dt>runs on</dt><dd>Linux + Proxmox</dd></div>
+      </dl>
+    </section>
+
+    <!-- WORK -->
+    <section id="work" class="section">
+      <header class="section-head">
+        <h2 class="section-title"><span class="hash">01</span> Selected work</h2>
+        <p class="section-note">Things that shipped and are out in public.</p>
+      </header>
+
+      <!-- Featured: Tavoro -->
+      <article class="feature">
+        <div class="window">
+          <div class="titlebar" aria-hidden="true"><span>tavoro — board</span><b></b><b></b><b></b></div>
+          <img src="img/tavoro.webp" width="1200" height="750" loading="lazy"
+               alt="Tavoro's Kanban board with cards in columns, a sidebar of workspace modules and a project header." />
+        </div>
+        <div class="feature-body">
+          <p class="kicker">Featured · TypeScript · Next.js</p>
+          <h3>Tavoro</h3>
+          <p>
+            A self-hosted workbench for instructional-design teams. It covers the
+            whole workflow in one place: intake requests, ADDIE/SAM projects,
+            storyboards and whiteboards, SME review links with guest reviewers,
+            sprints, and an objectives&nbsp;&rarr;&nbsp;content&nbsp;&rarr;&nbsp;assessment
+            alignment spine.
+          </p>
+          <ul class="chips">
+            <li>SAML SSO + SCIM</li>
+            <li>MCP server for AI assistants</li>
+            <li>Reports</li>
+            <li>Content lifecycle</li>
+          </ul>
+          <a class="link" href="https://github.com/32bitcolor/tavoro">View on GitHub &#8599;</a>
+        </div>
+      </article>
+
+      <div class="cards">
+        <article class="card">
+          <div class="window window-sm">
+            <div class="titlebar" aria-hidden="true"><span>awcc-linux</span><b></b><b></b><b></b></div>
+            <img src="img/awcc.webp" width="800" height="782" loading="lazy"
+                 alt="AWCC-Linux dashboard with CPU and GPU temperatures, fan speeds and a temperature history graph." />
+          </div>
+          <div class="card-body">
+            <div class="card-head">
+              <h3>AWCC-Linux</h3>
+              <span class="tag">Python · GTK4</span>
+            </div>
+            <p>
+              Alienware Command Center for Linux. Live temps, thermal profiles,
+              draggable fan curves, GPU/CPU power limits and a tray readout,
+              driven by the mainline <code>alienware-wmi</code> driver.
+            </p>
+            <div class="card-foot">
+              <span class="badge">v0.2.2</span>
+              <a href="https://github.com/32bitcolor/awcc-linux">Source &#8599;</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="window window-sm window-95">
+            <div class="titlebar" aria-hidden="true"><span>Frag95</span><b></b><b></b><b></b></div>
+            <div class="desk95" role="img" aria-label="Illustration of a teal Windows 95-style desktop with a Start button and taskbar.">
+              <div class="desk-icons" aria-hidden="true"><i></i><i></i><i></i></div>
+              <div class="taskbar" aria-hidden="true"><span class="start">Start</span><span class="clock">4:20 PM</span></div>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-head">
+              <h3>Frag95</h3>
+              <span class="tag">Arch · Shell</span>
+            </div>
+            <p>
+              A gaming-first Linux distro wearing a 90s desktop. NVIDIA and AMD
+              out of the box, Steam and Proton tuned, DOSBox, ScummVM and CRT
+              shaders for old games, plus a themed installer.
+            </p>
+            <div class="card-foot">
+              <span class="badge">v1.0 ISO</span>
+              <a href="https://github.com/32bitcolor/frag95">Source &#8599;</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="window window-sm">
+            <div class="titlebar" aria-hidden="true"><span>spice-panel</span><b></b><b></b><b></b></div>
+            <img src="img/spice.webp" width="1200" height="750" loading="lazy"
+                 alt="spice-panel dashboard in a blue-black sci-fi HUD style with server stats." />
+          </div>
+          <div class="card-body">
+            <div class="card-head">
+              <h3>spice-panel</h3>
+              <span class="tag">Go · React</span>
+            </div>
+            <p>
+              A web admin panel for Dune: Awakening private servers. It's a fork
+              of dune-admin with every paid UI dependency swapped for my own
+              sci-fi HUD component library.
+            </p>
+            <div class="card-foot">
+              <span class="badge">fork</span>
+              <a href="https://github.com/32bitcolor/spice-panel">Source &#8599;</a>
+            </div>
+          </div>
+        </article>
       </div>
     </section>
 
-    <!-- PROJECTS -->
-    <section id="projects" class="section">
-      <h2 class="section-title"><span class="hash">#</span> projects</h2>
-      <div class="cards">
+    <!-- LAB -->
+    <section id="lab" class="section">
+      <header class="section-head">
+        <h2 class="section-title"><span class="hash">02</span> In the lab</h2>
+        <p class="section-note">Early, experimental, or just for fun.</p>
+      </header>
 
-        <article class="card">
-          <div class="card-head">
-            <h3>frag95</h3>
-            <span class="tag">Shell</span>
+      <ul class="lab">
+        <li>
+          <a href="https://github.com/32bitcolor/openarcade">
+            <span class="lab-name">OpenArcade</span>
+            <span class="lab-desc">A self-hosted revival of GameSpy Arcade: server browser, rooms, buddies and voice for the classic games. Tauri + Rust.</span>
+            <span class="lab-status">planning</span>
+          </a>
+        </li>
+        <li>
+          <div>
+            <span class="lab-name">Proxmox homelab</span>
+            <span class="lab-desc">Where everything above gets built and tested: VMs and containers for app servers, game servers, LMS and identity labs.</span>
+            <span class="lab-status">always on</span>
           </div>
-          <p class="card-body">
-            A 90s-aesthetic, gaming-first Linux distro based on Arch. NVIDIA + AMD
-            out of the box, Steam, retro PC gaming, AUR-ready, KDE Plasma.
-          </p>
-          <div class="card-foot">
-            <a href="https://github.com/32bitcolor/frag95">Source &#8599;</a>
+        </li>
+        <li>
+          <div>
+            <span class="lab-name">Old games, new tricks</span>
+            <span class="lab-desc">Getting classic PC games and dead online games running natively on Linux, and patching them when they won't.</span>
+            <span class="lab-status">ongoing</span>
           </div>
-        </article>
-
-        <article class="card">
-          <div class="card-head">
-            <h3>idstudio</h3>
-            <span class="tag">TypeScript</span>
-          </div>
-          <p class="card-body">
-            <!-- TODO: add a one-line description of idstudio -->
-            A TypeScript project. (Add a short description here.)
-          </p>
-          <div class="card-foot">
-            <a href="https://github.com/32bitcolor/idstudio">Source &#8599;</a>
-          </div>
-        </article>
-
-        <!-- Duplicate this block to add another project -->
-        <article class="card card-add">
-          <div class="card-head">
-            <h3>+ next</h3>
-          </div>
-          <p class="card-body">
-            More on the way. Copy a card in <code>index.html</code> to add one.
-          </p>
-        </article>
-
-      </div>
+        </li>
+      </ul>
     </section>
 
     <!-- ABOUT -->
     <section id="about" class="section">
-      <h2 class="section-title"><span class="hash">#</span> about</h2>
+      <header class="section-head">
+        <h2 class="section-title"><span class="hash">03</span> About</h2>
+      </header>
       <div class="about">
-        <p>
-          I'm AJ &mdash; I like operating systems, retro computing, and making
-          software that feels good to use. Most of my time goes into
-          <a href="https://github.com/32bitcolor/frag95">frag95</a>, a Linux
-          distro that trades the sterile modern look for the fun of a 90s desktop
-          without giving up modern hardware support.
-        </p>
-        <p>
-          This site is a work in progress &mdash; consider it a changelog of the
-          stuff I make.
-        </p>
+        <div class="about-text">
+          <p>
+            I'm AJ. I like operating systems, retro computing, and software that
+            feels good to use. Lately that means two things: tools that make life
+            easier for the people who build training, and Linux setups that let
+            a gaming laptop be a gaming laptop.
+          </p>
+          <p>
+            I self-host almost everything I make, so most projects ship with a
+            real deployment story and docs that explain the gotchas I hit along
+            the way.
+          </p>
+        </div>
+        <ul class="stack" aria-label="Tools I use a lot">
+          <li>TypeScript</li><li>Next.js</li><li>React</li><li>Go</li>
+          <li>Rust</li><li>Python</li><li>GTK4</li><li>Postgres</li>
+          <li>Proxmox</li><li>Arch</li><li>Bazzite</li><li>MCP</li>
+        </ul>
       </div>
     </section>
 
     <!-- CONTACT -->
     <section id="contact" class="section">
-      <h2 class="section-title"><span class="hash">#</span> contact</h2>
+      <header class="section-head">
+        <h2 class="section-title"><span class="hash">04</span> Contact</h2>
+      </header>
       <div class="contact">
         <a class="contact-link" href="mailto:austin.funk@mac.com">
           <span class="contact-label">email</span>
@@ -130,11 +251,11 @@
   </main>
 
   <footer class="site-footer">
-    <p>&copy; <span id="year">2026</span> AJ Funk &middot; built with plain HTML &amp; CSS</p>
+    <div class="spectrum" aria-hidden="true"></div>
+    <p>&copy; <span id="year">2026</span> AJ Funk · plain HTML &amp; CSS · 16,777,216 colors and counting</p>
   </footer>
 
   <script>
-    // Set the year automatically
     document.getElementById('year').textContent = new Date().getFullYear();
   </script>
 </body>

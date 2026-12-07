@@ -6,13 +6,16 @@ Personal portfolio site for AJ Funk — served free by GitHub Pages at
 Plain HTML + CSS, no build step. Edit and push; the live site updates in a minute or two.
 
 ## Files
-- `index.html` — page content (hero, projects, about, contact)
+- `index.html` — page content (hero, selected work, lab, about, contact)
 - `style.css` — all styling (dark theme, edit the `:root` variables to recolor)
+- `img/` — project screenshots (WebP, ~1200px wide) + `og.jpg` social preview
 - `.nojekyll` — tells GitHub Pages to serve files as-is
 
 ## Add a project
-Copy one of the `<article class="card">` blocks in `index.html`, then change the
-title, tag, description, and link.
+- Shipped project: copy an `<article class="card">` block under **Selected work**,
+  drop a screenshot in `img/` (`cwebp -q 80 shot.png -o img/name.webp`), and update
+  the title, tag, badge, description and link. Cards sit in a 3-column grid.
+- Early/experimental: add an `<li>` to the `.lab` list under **In the lab**.
 
 ## Preview locally
 Just open `index.html` in a browser, or run a tiny server:

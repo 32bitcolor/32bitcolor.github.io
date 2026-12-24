@@ -12,9 +12,10 @@ Plain HTML + CSS, no build step. Edit and push; the live site updates in a minut
 - `.nojekyll` — tells GitHub Pages to serve files as-is
 
 ## Add a project
-- Shipped project: copy an `<article class="card">` block under **Selected work**,
-  drop a screenshot in `img/` (`cwebp -q 80 shot.png -o img/name.webp`), and update
-  the title, tag, badge, description and link. The grid is 2 columns, or 3 once there are 3+ cards.
+- Copy an `<article class="feature">` block under **Selected work** (alternate with
+  `feature feature-flip` to swap sides), drop a screenshot in `img/`
+  (`cwebp -q 80 shot.png -o img/name.webp`), and update the title, chips,
+  description and links.
 
 ## Preview locally
 Just open `index.html` in a browser, or run a tiny server:

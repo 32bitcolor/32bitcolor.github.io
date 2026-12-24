@@ -4,11 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>AJ Funk — 32bitcolor</title>
-  <meta name="description" content="AJ Funk (32bitcolor) builds self-hosted tools for learning teams, Linux utilities, and retro-flavored software. Tavoro, Carmia, AWCC-Linux, Frag95 and more." />
+  <meta name="description" content="AJ Funk (32bitcolor) builds self-hosted tools for learning teams and Linux utilities: Tavoro, Carmia and AWCC-Linux." />
   <meta name="theme-color" content="#0b0d12" />
 
   <meta property="og:title" content="AJ Funk — 32bitcolor" />
-  <meta property="og:description" content="Self-hosted tools for learning teams, Linux utilities, and retro-flavored software." />
+  <meta property="og:description" content="Self-hosted tools for learning teams, and Linux utilities." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://32bitcolor.github.io" />
   <meta property="og:image" content="https://32bitcolor.github.io/img/og.jpg" />
@@ -45,8 +45,8 @@
       <div class="hero-copy">
       <p class="boot" aria-hidden="true"><span class="prompt">C:\&gt;</span> whoami<span class="caret"></span></p>
       <h1 class="hero-title">
-        AJ Funk builds <span class="grad">self&#8209;hosted tools</span>,
-        Linux utilities &amp; retro&#8209;flavored software.
+        AJ Funk builds <span class="grad">self&#8209;hosted tools</span>
+        for learning teams &amp; Linux utilities.
       </h1>
       <p class="hero-sub">
         By day I'm thinking about how learning teams work. The rest of the time
@@ -64,7 +64,7 @@
         <div class="titlebar" aria-hidden="true"><span>status.txt</span><b></b><b></b><b></b></div>
         <dl class="status-list">
           <div><dt>Building</dt><dd><a href="https://github.com/32bitcolor/tavoro">Tavoro</a> and <a href="#carmia">Carmia</a>, tools for people who make training</dd></div>
-          <div><dt>Latest release</dt><dd><a href="https://github.com/32bitcolor/awcc-linux/releases/latest">AWCC-Linux 0.2.2</a></dd></div>
+          <div><dt>Latest release</dt><dd><a href="https://github.com/32bitcolor/carmia/releases/latest">Carmia 2.9.0</a></dd></div>
           <div><dt>Daily driver</dt><dd>Bazzite on an Alienware m18</dd></div>
           <div><dt>Homelab</dt><dd>Proxmox, always something running</dd></div>
         </dl>
@@ -115,75 +115,56 @@
           <p class="kicker">Featured · TypeScript · Open source</p>
           <h3>Carmia</h3>
           <p>
-            Course authoring that AI agents can drive. Build responsive e-learning
-            in a block editor, or let Claude or ChatGPT build it through a
-            ~100-tool MCP server. Courses stay on brand, and they export to
-            SCORM, xAPI, cmi5, web and PDF, or plug straight into an LMS over
-            LTI 1.3. It can also import your Rise 360 courses.
+            Self-hosted course authoring that AI agents can drive. Build
+            responsive e-learning in a block editor, or let Claude or ChatGPT
+            build it through more than 150 MCP tools. Courses stay on brand and
+            export to SCORM, xAPI, cmi5, web and PDF, or plug into an LMS over
+            LTI 1.3. It imports Rise 360 courses, and the Carmia Capture browser
+            extension helps keep course screenshots current.
           </p>
           <ul class="chips">
             <li>MCP server</li>
+            <li>Screen capture</li>
             <li>Brand kits</li>
             <li>SCORM · xAPI · cmi5 · LTI 1.3</li>
             <li>WCAG 2.2 AA</li>
           </ul>
           <div class="feature-links">
-            <a class="link" href="https://web.carmia.io/demo/tour/">Try the demo course &#8599;</a>
+            <a class="link" href="https://www.carmia.io">Visit carmia.io &#8599;</a>
+            <a class="link link-quiet" href="https://web.carmia.io/demo/tour/">Try the demo course &#8599;</a>
             <a class="link link-quiet" href="https://github.com/32bitcolor/carmia">View on GitHub &#8599;</a>
             <a class="link link-quiet" href="https://web.carmia.io/help">Read the docs &#8599;</a>
           </div>
         </div>
       </article>
 
-      <div class="cards">
-        <article class="card">
-          <div class="window window-sm">
-            <div class="titlebar" aria-hidden="true"><span>awcc-linux</span><b></b><b></b><b></b></div>
-            <img src="img/awcc.webp" width="832" height="520" loading="lazy"
-                 alt="AWCC-Linux dashboard with thermal profile buttons, CPU and GPU temperature tiles and a temperature history graph." />
+      <!-- Featured: AWCC-Linux -->
+      <article class="feature" id="awcc-linux">
+        <div class="window">
+          <div class="titlebar" aria-hidden="true"><span>awcc-linux — dashboard</span><b></b><b></b><b></b></div>
+          <img src="img/awcc.webp" width="832" height="520" loading="lazy"
+               alt="AWCC-Linux dashboard with thermal profile buttons, CPU and GPU temperature tiles and a temperature history graph." />
+        </div>
+        <div class="feature-body">
+          <p class="kicker">Featured · Python · GTK4</p>
+          <h3>AWCC-Linux</h3>
+          <p>
+            Alienware Command Center for Linux. Live temps, thermal profiles,
+            draggable fan curves, GPU/CPU power limits and a tray readout,
+            driven by the mainline <code>alienware-wmi</code> driver.
+          </p>
+          <ul class="chips">
+            <li>Custom fan curves</li>
+            <li>Auto-profiles</li>
+            <li>System tray</li>
+            <li>CLI</li>
+          </ul>
+          <div class="feature-links">
+            <a class="link" href="https://github.com/32bitcolor/awcc-linux">View on GitHub &#8599;</a>
+            <a class="link link-quiet" href="https://github.com/32bitcolor/awcc-linux/releases/latest">Latest release &#8599;</a>
           </div>
-          <div class="card-body">
-            <div class="card-head">
-              <h3>AWCC-Linux</h3>
-              <span class="tag">Python</span>
-            </div>
-            <p>
-              Alienware Command Center for Linux. Live temps, thermal profiles,
-              draggable fan curves, GPU/CPU power limits and a tray readout,
-              driven by the mainline <code>alienware-wmi</code> driver.
-            </p>
-            <div class="card-foot">
-              <span class="badge">v0.2.2</span>
-              <a href="https://github.com/32bitcolor/awcc-linux">Source &#8599;</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="window window-sm window-95">
-            <div class="titlebar" aria-hidden="true"><span>Frag95</span><b></b><b></b><b></b></div>
-            <div class="desk95" role="img" aria-label="Illustration of a teal Windows 95-style desktop with a Start button and taskbar.">
-              <div class="desk-icons" aria-hidden="true"><span><i></i>My PC</span><span><i></i>Games</span><span><i></i>Steam</span></div>
-              <div class="taskbar" aria-hidden="true"><span class="start">Start</span><span class="clock">4:20 PM</span></div>
-            </div>
-          </div>
-          <div class="card-body">
-            <div class="card-head">
-              <h3>Frag95</h3>
-              <span class="tag">Arch</span>
-            </div>
-            <p>
-              A gaming-first Linux distro wearing a 90s desktop. NVIDIA and AMD
-              out of the box, Steam and Proton tuned, DOSBox, ScummVM and CRT
-              shaders for old games, plus a themed installer.
-            </p>
-            <div class="card-foot">
-              <span class="badge">v1.0 ISO</span>
-              <a href="https://github.com/32bitcolor/frag95">Source &#8599;</a>
-            </div>
-          </div>
-        </article>
-      </div>
+        </div>
+      </article>
     </section>
 
     <!-- ABOUT -->
